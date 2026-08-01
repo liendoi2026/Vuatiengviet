@@ -1,0 +1,6 @@
+{
+  "name": "Đua Xe Công Thức 1 Tri Thức",
+  "description": "Game đua xe F1 tương tác tri thức giáo dục với hiệu ứng tăng tốc Nitro, xịt lốp, âm thanh sinh động, bảng xếp hạng và xuất báo cáo kết quả.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
